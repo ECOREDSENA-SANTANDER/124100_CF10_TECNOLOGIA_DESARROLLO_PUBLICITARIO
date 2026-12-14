@@ -89,10 +89,10 @@ export default {
       ],
     },
     cuestionario: {
-      tema: 'Nombre del CF',
+      tema: 'Diseño de piezas gráficas',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> verificar la comprensión de la estructura del anuncio, el color, la composición, la tipografía y el desarrollo de piezas gráficas.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!..',
       titulo_reprobado: 'VUELVA A INTENTARLO..',
@@ -100,404 +100,668 @@ export default {
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            'Una pieza requiere incluir el teléfono y el sitio web del anunciante. ¿En qué elemento deben ubicarse?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Encabezado.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
+              texto: 'Pie de anuncio.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
+              texto: 'Cuerpo del texto.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'Mensaje principal.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+            '¿Qué elemento del anuncio desarrolla las promesas secundarias del producto?',
+          imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
+              texto: 'Cuerpo del texto.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: '<em>Auto</em>',
+              texto: 'Encabezado.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
+              texto: 'Pie de anuncio.',
+              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
+              texto: 'Logotipo.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+          texto:
+            'Un anuncio utiliza la expresión «Solicite su cotización hoy». ¿Qué función del mensaje predomina?',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
+              texto: 'Poética.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Emotiva.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
+              texto: 'Fática.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
+              texto: 'Conativa.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
+            'Una campaña aprovecha una banca existente para integrarla al mensaje publicitario. ¿Qué estilo aplica?',
+          imagen: require('@/assets/actividad/imagen4.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Inversión.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Metáfora.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Unificación.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Consecuencia extrema.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 5,
+          texto:
+            'Un anuncio presenta los problemas exagerados que surgen al no utilizar el producto. ¿Qué estilo emplea?',
+          imagen: require('@/assets/actividad/imagen5.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Activación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Inversión.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Unificación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Esfuerzos extremos.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 6,
+          texto:
+            'Una pieza invita al público a mover una parte del anuncio para completar el mensaje. ¿Qué estilo utiliza?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Activación.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Metáfora.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Inversión.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Comportamiento extremo.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 7,
+          texto:
+            'Un diseñador utiliza diferentes matices de un solo color. ¿Qué escala cromática aplica?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Complementaria.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Triádica.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Análoga.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Monocromática.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 8,
+          texto:
+            'Se seleccionan tres colores equidistantes en el círculo cromático. ¿Qué combinación se obtiene?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Monocromática.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Análoga.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Tríada.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Acromática.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 9,
+          texto:
+            'Al incorporar gris a un color puro, ¿qué propiedad disminuye principalmente?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Saturación.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Matiz.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Temperatura.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Contraste de tamaño.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 10,
+          texto:
+            'Un diseñador modifica qué tan claro u oscuro resulta un color. ¿Qué propiedad está ajustando?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Matiz.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Valor o brillo.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Temperatura.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Saturación.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 11,
+          texto:
+            'Según Eva Heller, ¿qué criterio orienta la elección del color en una pieza publicitaria?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
+              texto: 'La distribución aleatoria de pigmentos.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
+              texto: 'La cantidad de textos del anuncio.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Board</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
+              texto: 'La dimensión física del soporte.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 6,
-          texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Borrar componentes.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Seleccionar y editar capas.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 7,
-          texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 8,
-          texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 9,
-          texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
+              texto: 'La relación del color con sentimientos y significados.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 10,
-          texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            'Un anuncio busca transmitir optimismo y felicidad mediante el color de fondo. ¿Qué color se ajusta a esta intención según el componente?',
+          imagen: require('@/assets/actividad/imagen2.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Negro.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Gris.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Amarillo.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Violeta.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 13,
+          texto:
+            'Una pieza integra sus signos y textos de manera coherente con el contenido. ¿Qué ley de composición aplica?',
           imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Ley de la unidad o del orden estético.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Ley de la variedad y el interés.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Ley de contraste o del conflicto.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Ley del resalte y la subordinación.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            'El diseñador establece un elemento dominante y asigna menor importancia a los demás. ¿Qué ley aplica?',
           imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Ley de la armonía.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Ley del resalte y la subordinación.',
               esCorrecta: true,
             },
+            {
+              id: 'c',
+              texto: 'Ley de la variedad y el interés.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Ley de la unidad o del orden estético.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
+            '¿Qué proporción aproxima el número áureo utilizado en la composición gráfica?',
+          imagen: require('@/assets/actividad/imagen5.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: '1:1.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: '1:2.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: '1:3.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: '1:1,618.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 16,
+          texto:
+            'Una pieza destaca la forma del producto sobre un fondo limpio. ¿Qué tipo de <em>layout</em> corresponde?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Axial.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Tipográfico.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Silueta.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Mondrian o reticular.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 17,
+          texto:
+            'Una composición distribuye los elementos según los ejes horizontal, vertical y de profundidad. ¿Qué tipo de <em>layout</em> utiliza?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Axial.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Póster.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Silueta.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Tipográfico.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 18,
+          texto:
+            'Una fuente presenta pequeños remates en los extremos de las letras. ¿A qué familia corresponde?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Manuscrita.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Sin <em>serif</em>.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Decorativa.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: '<em>Serif</em>.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 19,
+          texto:
+            'El diseñador ajusta la distancia entre dos letras específicas de una palabra. ¿Qué elemento modifica?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Interlineado.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Interletraje.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Jerarquía.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Espaciado general.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 20,
+          texto:
+            'Antes de digitalizar la pieza, el equipo organiza en un borrador el concepto, los textos y los elementos gráficos. ¿Qué está elaborando?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'El arte final.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'El informe de campaña.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'El boceto.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'El plan de medios.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        'Ha alcanzado al menos el 70 % de respuestas correctas. Demuestra comprensión del componente formativo.',
       mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
+        'Aún no ha alcanzado el 70 % de respuestas correctas. Revise los contenidos y realice nuevamente el cuestionario.',
     },
   }),
 }
