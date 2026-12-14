@@ -94,8 +94,8 @@ export default {
       introduccion:
         '<b> Objetivo:</b> verificar la comprensión de la estructura del anuncio, el color, la composición, la tipografía y el desarrollo de piezas gráficas.',
       barajarPreguntas: true,
-      titulo_aprobado: '¡BUEN TRABAJO!..',
-      titulo_reprobado: 'VUELVA A INTENTARLO..',
+      titulo_aprobado: '¡BUEN TRABAJO!',
+      titulo_reprobado: 'VUELVA A INTENTARLO',
       preguntas: [
         {
           id: 1,
